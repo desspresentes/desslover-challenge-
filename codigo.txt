@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><img src="logo_desslovers.jpg" alt="desslovers"></title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Poppins:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dessPink: '#FF5789',
+                        dessPinkDark: '#E03E70',
+                        dessYellow: '#FFD700',
+                        dessDark: '#1a1a1a',
+                        dessCard: '#2A2A2A'
+                    },
+                    fontFamily: {
+                        title: ['Fredoka', 'sans-serif'],
+                        body: ['Poppins', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'chalkboard': 'radial-gradient(circle at center, #2c2c2c 0%, #111 100%)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #111;
+            /* Textura sutil para simular o quadro negro */
+            background-image: radial-gradient(#333 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        .text-glow-pink {
+            text-shadow: 0 0 10px rgba(255, 87, 137, 0.5), 0 0 20px rgba(255, 87, 137, 0.3);
+        }
+
+        .text-glow-yellow {
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.5), 0 0 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .sticker-effect {
+            background: white;
+            border: 4px solid white;
+            border-radius: 12px;
+            box-shadow: 4px 4px 0px rgba(0,0,0,0.5);
+            color: #111;
+        }
+
+        .card-hover {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(255, 87, 137, 0.2);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #FF5789;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="font-body text-gray-200 antialiased min-h-screen pb-16">
+
+    <!-- Header / Logo Area -->
+    <header class="w-full flex flex-col items-center justify-center pt-12 pb-6 px-4 text-center relative overflow-hidden">
+        
+        <!-- Elementos decorativos (Estrelas) -->
+        <div class="absolute top-10 left-10 text-dessYellow text-3xl animate-pulse">✨</div>
+        <div class="absolute bottom-10 right-10 text-dessPink text-3xl animate-pulse">💖</div>
+        
+        <!-- Substitua o src pela sua imagem logo_dess.png -->
+        <div class="mb-6 relative group">
+            <div class="absolute -inset-1 bg-gradient-to-r from-dessPink to-dessYellow rounded-lg blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+            <div class="relative bg-dessDark p-4 rounded-xl border-2 border-dessPink shadow-2xl">
+                <!-- Se você tiver o link da imagem hospedada, coloque no src abaixo. 
+                     Como fallback, criei um texto estilizado. -->
+                <h1 class="font-title text-5xl md:text-6xl font-bold uppercase tracking-tighter transform -rotate-2">
+                    <span class="text-white">Dess</span><span class="text-dessPink">Lover</span><br>
+                    <span class="text-dessYellow text-4xl md:text-5xl">Challenge</span>
+                </h1>
+            </div>
+        </div>
+        
+        <p class="font-title text-xl md:text-2xl text-white mt-4 bg-dessPink px-6 py-2 rounded-full shadow-lg transform rotate-1 border-2 border-white">
+            Aniversário 2 Anos 🥳
+        </p>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-3xl mx-auto px-4 sm:px-6">
+
+        <!-- Intro -->
+        <section class="bg-dessCard bg-opacity-90 backdrop-blur-sm rounded-3xl p-6 md:p-8 mb-8 border border-gray-700 shadow-xl text-center">
+            <h2 class="font-title text-2xl md:text-3xl text-white mb-4">Olá, <span class="text-dessPink font-bold">DessLover!</span> 💎</h2>
+            <p class="text-lg leading-relaxed mb-4">Parabéns, você foi um dos <strong>8 selecionados</strong> para o nosso desafio de aniversário!</p>
+            <p class="text-md text-gray-300 mb-6">Seu objetivo é criar um conteúdo (vídeo ou foto) incrível envolvendo a Dess.</p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mt-6">
+                <div class="bg-gray-800 border-2 border-dessYellow rounded-xl p-4 flex-1">
+                    <p class="text-sm text-gray-400 font-semibold uppercase">Maior Engajamento</p>
+                    <p class="font-title text-2xl text-dessYellow mt-1">🥇 R$ 200</p>
+                    <p class="text-xs mt-1">+ Destaque "Cliente de Ouro"</p>
+                </div>
+                <div class="bg-gray-800 border-2 border-gray-400 rounded-xl p-4 flex-1">
+                    <p class="text-sm text-gray-400 font-semibold uppercase">Voto Popular</p>
+                    <p class="font-title text-2xl text-white mt-1">🥈 R$ 150</p>
+                    <p class="text-xs mt-1">Em compras</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Regras de Ouro -->
+        <section class="card-hover bg-dessCard rounded-3xl p-6 md:p-8 mb-8 border-l-8 border-red-500 shadow-xl relative overflow-hidden">
+            <div class="absolute top-0 right-0 p-4 opacity-10 text-6xl">🔴</div>
+            <h2 class="font-title text-2xl md:text-3xl text-white mb-6 flex items-center gap-3">
+                <span>🔴</span> Regras de Ouro
+            </h2>
+            <ul class="space-y-4">
+                <li class="flex items-start gap-3">
+                    <span class="text-red-500 font-bold mt-1">✓</span>
+                    <div>
+                        <strong class="text-white block">Prazo de entrega:</strong> 
+                        Enviar o arquivo aqui no privado até o dia <span class="text-dessPink font-bold">12/05 (domingo)</span>.
+                    </div>
+                </li>
+                <li class="flex items-start gap-3">
+                    <span class="text-red-500 font-bold mt-1">✓</span>
+                    <div>
+                        <strong class="text-white block">Formato:</strong> 
+                        Vídeo (Reels style) de até 30 segundos ou Foto em alta resolução.
+                    </div>
+                </li>
+                <li class="flex items-start gap-3">
+                    <span class="text-red-500 font-bold mt-1">✓</span>
+                    <div>
+                        <strong class="text-white block">Posição:</strong> 
+                        Sempre na vertical (em pé), ocupando a tela toda do celular (9:16).
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Ideias de Conteúdo -->
+        <section class="card-hover bg-dessCard rounded-3xl p-6 md:p-8 mb-8 border-t-8 border-green-500 shadow-xl relative">
+            <div class="absolute top-0 right-0 p-4 opacity-10 text-6xl">🟢</div>
+            <h2 class="font-title text-2xl md:text-3xl text-white mb-2 flex items-center gap-3">
+                <span>🟢</span> O que o conteúdo deve ter?
+            </h2>
+            <p class="mb-6 text-gray-400">Você tem liberdade total, mas aqui estão algumas ideias para te inspirar:</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                
+                <div class="bg-gray-800 p-4 rounded-xl border border-gray-700">
+                    <h3 class="font-title text-dessYellow text-lg mb-2">🔥 Antes e Depois</h3>
+                    <p class="text-sm">Mostra antes (sem) e o depois (usando o produto da Dess).</p>
+                </div>
+
+                <div class="bg-gray-800 p-4 rounded-xl border border-gray-700">
+                    <h3 class="font-title text-dessYellow text-lg mb-2">😂 Vídeo Engraçado / Sketch</h3>
+                    <p class="text-sm">Mini cena: "tentando trabalhar vs minha caneca chama atenção" ou "chegando pedido da Dess".</p>
+                </div>
+
+                <div class="bg-gray-800 p-4 rounded-xl border border-gray-700">
+                    <h3 class="font-title text-dessYellow text-lg mb-2">💛 Depoimento Emocional</h3>
+                    <p class="text-sm">Simples e forte: "por que eu amo a Dess" ou "minha experiência de compra".</p>
+                </div>
+
+                <div class="bg-gray-800 p-4 rounded-xl border border-gray-700">
+                    <h3 class="font-title text-dessYellow text-lg mb-2">🎭 Transformação de Humor</h3>
+                    <p class="text-sm">Eu triste 😐 ➔ pego produto da Dess ➔ Eu feliz 😍</p>
+                </div>
+
+                <div class="bg-gray-800 p-4 rounded-xl border border-gray-700">
+                    <h3 class="font-title text-dessYellow text-lg mb-2">💼 Rotina com a Dess</h3>
+                    <p class="text-sm">"Meu dia comigo e minha caneca" ou "o que eu levo pro trabalho".</p>
+                </div>
+
+                <div class="bg-gray-800 p-4 rounded-xl border border-gray-700">
+                    <h3 class="font-title text-dessYellow text-lg mb-2">🛍️ Comprei e não me arrependo</h3>
+                    <p class="text-sm">Mostra o produto e fala o benefício direto.</p>
+                </div>
+
+                <div class="bg-gray-800 p-4 rounded-xl border border-gray-700">
+                    <h3 class="font-title text-dessYellow text-lg mb-2">🧪 Testando o Produto</h3>
+                    <p class="text-sm">"Essa garrafa mantém gelado?" Gera curiosidade e retenção.</p>
+                </div>
+
+                <div class="bg-gray-800 p-4 rounded-xl border border-gray-700">
+                    <h3 class="font-title text-dessYellow text-lg mb-2">🧲 Não precisava, mas...</h3>
+                    <p class="text-sm">"Agora não vivo sem!" Storytelling rápido e muito identificável.</p>
+                </div>
+            </div>
+
+            <div class="mt-6 p-4 bg-gray-900 rounded-xl border border-dessPink">
+                <h4 class="font-title text-dessPink mb-2">💡 Dicas Extras de Formato:</h4>
+                <ul class="text-sm space-y-2">
+                    <li><strong>O "Momento Mágico":</strong> Filme o café quente revelando a estampa da caneca mágica!</li>
+                    <li><strong>Review Sincero:</strong> Conte como o item decora seu ambiente.</li>
+                    <li><strong>Dancinha/Trend:</strong> Use um áudio em alta no Instagram.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Dicas para Ganhar -->
+        <section class="card-hover bg-dessCard rounded-3xl p-6 md:p-8 mb-8 border-l-8 border-dessYellow shadow-xl">
+            <h2 class="font-title text-2xl md:text-3xl text-white mb-6 flex items-center gap-3">
+                <span>🟡</span> Dicas para Ganhar
+            </h2>
+            <div class="space-y-4">
+                <div class="flex gap-4 items-start">
+                    <div class="text-2xl">☀️</div>
+                    <div>
+                        <strong class="text-white block font-title">Luz é tudo</strong>
+                        <p class="text-sm text-gray-300">Grave de frente para uma janela durante o dia. A luz natural valoriza muito os produtos.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4 items-start">
+                    <div class="text-2xl">🪴</div>
+                    <div>
+                        <strong class="text-white block font-title">Cenário</strong>
+                        <p class="text-sm text-gray-300">Escolha um cantinho limpo e organizado (sua mesa de trabalho, estante de livros ou um fundo neutro).</p>
+                    </div>
+                </div>
+                <div class="flex gap-4 items-start">
+                    <div class="text-2xl">💖</div>
+                    <div>
+                        <strong class="text-white block font-title">Energia</strong>
+                        <p class="text-sm text-gray-300">Mostre sua personalidade! Queremos ver a conexão real entre você e a Dess.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cronograma & Regras Importantes -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+            
+            <!-- Cronograma -->
+            <section class="bg-gray-800 rounded-3xl p-6 border border-gray-700 shadow-xl">
+                <h2 class="font-title text-xl text-white mb-4 flex items-center gap-2">
+                    <span>📅</span> Cronograma
+                </h2>
+                <div class="space-y-3 text-sm relative before:absolute before:inset-0 before:ml-2 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-gray-600 before:to-transparent">
+                    <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                        <div class="flex items-center justify-center w-5 h-5 rounded-full border-2 border-dessPink bg-gray-900 text-dessPink shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow"></div>
+                        <div class="w-[calc(100%-2.5rem)] md:w-[calc(50%-1.25rem)] p-2 rounded-lg border border-gray-700 bg-gray-900">
+                            <span class="font-bold text-dessPink">08/05</span><br>Abertura Inscrições
+                        </div>
+                    </div>
+                    <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                        <div class="flex items-center justify-center w-5 h-5 rounded-full border-2 border-dessYellow bg-gray-900 text-dessYellow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow"></div>
+                        <div class="w-[calc(100%-2.5rem)] md:w-[calc(50%-1.25rem)] p-2 rounded-lg border border-gray-700 bg-gray-900">
+                            <span class="font-bold text-dessYellow">09 a 12/05</span><br>Criação do Conteúdo
+                        </div>
+                    </div>
+                    <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                        <div class="flex items-center justify-center w-5 h-5 rounded-full border-2 border-green-500 bg-gray-900 text-green-500 shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow"></div>
+                        <div class="w-[calc(100%-2.5rem)] md:w-[calc(50%-1.25rem)] p-2 rounded-lg border border-gray-700 bg-gray-900">
+                            <span class="font-bold text-green-500">13/05 às 19h</span><br>Postagem Oficial
+                        </div>
+                    </div>
+                    <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                        <div class="flex items-center justify-center w-5 h-5 rounded-full border-2 border-blue-500 bg-gray-900 text-blue-500 shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow"></div>
+                        <div class="w-[calc(100%-2.5rem)] md:w-[calc(50%-1.25rem)] p-2 rounded-lg border border-gray-700 bg-gray-900">
+                            <span class="font-bold text-blue-500">15/05 às 19h</span><br>Resultado 🏆
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Regras Importantes -->
+            <section class="sticker-effect p-6 flex flex-col justify-center transform rotate-1">
+                <h2 class="font-title text-xl text-black mb-4 flex items-center gap-2">
+                    <span>🚨</span> Atenção!
+                </h2>
+                <ul class="space-y-3 text-sm font-semibold text-gray-800">
+                    <li class="flex gap-2"><span>📌</span> O perfil precisa estar ABERTO no dia da postagem.</li>
+                    <li class="flex gap-2"><span>⏰</span> Postagem obrigatória dia 13/05 às 19h.</li>
+                    <li class="flex gap-2"><span>🤝</span> Será em COLLAB com <span class="text-dessPinkDark">@desspresentes</span>.</li>
+                    <li class="flex gap-2"><span>🔥</span> Vale chamar amigos, engajar, divulgar… faz parte do jogo 😏</li>
+                </ul>
+            </section>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-center mt-12 mb-8">
+            <h2 class="font-title text-4xl text-white text-glow-pink mb-4 transform -rotate-2">Boa Sorte! 🍀</h2>
+            <p class="text-gray-500 text-sm">Dess Presentes - Aniversário 2 Anos</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
